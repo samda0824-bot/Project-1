@@ -1,0 +1,13 @@
+meme_dict={"LOL": "una respuesta a algo gracioso",
+"CRINGE": "algo raro o embarazoso",
+"ROFL": "una respuesta a una broma",
+"SHEESH": "ligera desaprobación",
+"CREEPY": "aterrador, siniestro",
+"AGGRO": "ponerse agresivo/enojado"}
+print("Bienvenido al diccionario de internet!")
+m_word=input("Escribe una palabra que no entiendas!").upper()
+if m_word in meme_dict.keys():
+    print("la palabra es",m_word)
+    print("su significado es ",meme_dict[m_word])
+else:
+    print("La palabra no esta en nuestra base de datos")
